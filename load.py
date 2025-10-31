@@ -30,6 +30,16 @@ df = pd.concat([df, encoded_df], axis=1)
 # remove BOROUGH 
 df.drop(columns="BOROUGH", inplace=True)
 
+# Encode ZIP CODE strings 
+df["ZIP CODE"] = df["ZIP CODE"].str.strip()
+df["ZIP CODE"] = df["ZIP CODE"].fillna("UNKNOWN")
+
+zipcode_encoded = hot_encoder.fit_transform(df[["ZIP CODE"]])
+encoded_df = pd.DataFrame(zipcode_encoded, columns=hot_encoder.get_feature_names_out(["ZIP CODE"]))
+df = pd.concat([df, encoded_df], axis=1)
+# remove ZIP CODE
+df.drop(columns="ZIP CODE", inplace=True)
+
 
 print(df.head())
 
