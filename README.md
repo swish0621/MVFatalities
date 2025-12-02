@@ -20,14 +20,14 @@ After preprocessing and feature engineering, a binary target FATAL is defined (1
 ## Link to Presentation
 
 ## Setup Instructions
-```
+```bash
 git clone https://github.com/swish0621/MVFatalities.git
 cd MVFatalities 
 
-# create and activate virtual environent
+# create and activate virtual environment
 python -m venv venv
 source venv/bin/activate    # macOS / Linux
-# venv/Scripts/activate     # Windows
+# venv\Scripts\activate     # Windows
 
 # install dependencies
 pip install -r requirements.txt
@@ -43,11 +43,11 @@ Place the CSV in the root directory before running and ensure it is named:
  "Motor_Vehicle_Collisions_-_Crashes.csv"
 
 ## Run Analysis
-```
+```bash
 python -m project 
 ```
 
-For faster processing uncomment the line in load.py
+For faster processing uncomment the line in load.py (may affect results)
 ```
 # df = df.head(10000)
 ```
