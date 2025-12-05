@@ -15,8 +15,9 @@ After preprocessing and feature engineering, a binary target FATAL is defined (1
 - Do the highest risk factors show meaningful temporal or seasonal patterns?
 - Do the same factors remain important when used to predict fatalities in a supervised model?
 
-## 📝 Link to Paper
-(tbd)
+## 📝 Link to Paper  
+[Influencing Factors in Motor Vehicle Fatalities in NYC](Influencing%20Factors%20in%20Motor%20Vehicle%20Fatalities%20in%20NYC.pdf)
+
 ## 📹 Link to Presentation
 (tbd)
 ## 🛠️ Setup Instructions
