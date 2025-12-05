@@ -19,7 +19,7 @@ After preprocessing and feature engineering, a binary target FATAL is defined (1
 [Influencing Factors in Motor Vehicle Fatalities in NYC](Influencing%20Factors%20in%20Motor%20Vehicle%20Fatalities%20in%20NYC.pdf)
 
 ## 📹 Link to Presentation
-(tbd)
+[Influencing Factors in Motor Vehicle Fatalities in NYC](https://youtu.be/iNTcKyw1YSg)
 ## 🛠️ Setup Instructions
 ```bash
 git clone https://github.com/swish0621/MVFatalities.git
